@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+baseline.json
+# keep real captures out of git (they can contain private data)
+*.pcap
+*.pcapng
+!samples/demo.pcap
