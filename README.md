@@ -232,3 +232,11 @@ cybersecurity-labs/
 Made by **[Ali Shadi](https://github.com/Alishadi26)**, Computer Science @ AASTMT, Cairo · interested in **cybersecurity**, AI and software engineering
 
 </div>
+
+---
+
+## 👤 Author
+
+- **Ali Shadi**, CS student at AASTMT, Cairo
+- LinkedIn: https://www.linkedin.com/in/alishadi26
+- GitHub: https://github.com/Alishadi26
